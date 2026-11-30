@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Private dining and events at La Maison - Host your special occasion in our elegant private dining room or reserve the entire restaurant.">
+    <title>Private Events | La Maison</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="events">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="index.html" class="nav__logo" aria-label="La Maison - Home">
+                <span class="nav__logo-mark">LM</span>
+                <span class="nav__logo-text">La Maison</span>
+            </a>
+
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav__link" role="menuitem">Home</a></li>
+                <li role="none"><a href="menu.html" class="nav__link" role="menuitem">Menu</a></li>
+                <li role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
+                <li role="none"><a href="events.html" class="nav__link" role="menuitem" aria-current="page">Events</a></li>
+                <li role="none"><a href="reservations.html" class="nav__link nav__link--cta" role="menuitem">Reservations</a></li>
+                <li role="none"><a href="order.html" class="nav__link nav__link--order" role="menuitem">Order Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="page-header__background" aria-hidden="true"></div>
+            <div class="page-header__overlay" aria-hidden="true"></div>
+            <div class="container page-header__content">
+                <p class="page-header__tagline">Celebrate With Us</p>
+                <h1 class="page-header__title" id="page-title">Private Events</h1>
+                <p class="page-header__description">From intimate gatherings to grand celebrations, our dedicated events team creates unforgettable experiences tailored to your vision.</p>
+            </div>
+        </section>
+
+        <!-- Event Spaces -->
+        <section class="event-spaces" aria-labelledby="spaces-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="spaces-title">Our Event Spaces</h2>
+                    <p class="section-subtitle">Three distinctive venues for every occasion</p>
+                </header>
+
+                <div class="event-spaces__grid">
+                    <!-- Private Dining Room -->
+                    <article class="event-space" data-animate>
+                        <div class="event-space__image" aria-hidden="true" style="background: linear-gradient(135deg, #5C443A 0%, #4A3F37 100%);"></div>
+                        <div class="event-space__content">
+                            <div class="event-space__badge">Most Popular</div>
+                            <h3 class="event-space__name">The Private Dining Room</h3>
+                            <p class="event-space__description">An intimate, windowless room with dedicated service entrance, perfect for business dinners, family celebrations, and wine tastings. Features customizable lighting and built-in AV capabilities.</p>
+                            <ul class="event-space__specs">
+                                <li><strong>Capacity:</strong> 8–16 seated / 20 standing</li>
+                                <li><strong>Minimum Spend:</strong> $2,500 (lunch) / $4,000 (dinner)</li>
+                                <li><strong>Menu:</strong> Custom prix fixe or tasting menu</li>
+                                <li><strong>Amenities:</strong> AV system, dedicated server, climate control</li>
+                            </ul>
+                            <a href="#inquire" class="btn btn--primary event-space__cta">Inquire About This Space</a>
+                        </div>
+                    </article>
+
+                    <!-- Chef's Counter -->
+                    <article class="event-space" data-animate>
+                        <div class="event-space__image" aria-hidden="true" style="background: linear-gradient(135deg, #6B5B4A 0%, #5C443A 100%);"></div>
+                        <div class="event-space__content">
+                            <h3 class="event-space__name">The Chef's Counter</h3>
+                            <p class="event-space__description">An exclusive front-row seat to our open kitchen. Guests interact with the culinary team throughout a bespoke tasting menu with optional wine pairings. The ultimate insider experience.</p>
+                            <ul class="event-space__specs">
+                                <li><strong>Capacity:</strong> 4–8 guests</li>
+                                <li><strong>Minimum Spend:</strong> $3,500</li>
+                                <li><strong>Menu:</strong> Chef's tasting menu only (9 courses)</li>
+                                <li><strong>Amenities:</strong> Kitchen interaction, sommelier pairing, customized menu printing</li>
+                            </ul>
+                            <a href="#inquire" class="btn btn--outline event-space__cta">Inquire About This Space</a>
+                        </div>
+                    </article>
+
+                    <!-- Full Restaurant Buyout -->
+                    <article class="event-space" data-animate>
+                        <div class="event-space__image" aria-hidden="true" style="background: linear-gradient(135deg, #4A3F37 0%, #2D2A27 100%);"></div>
+                        <div class="event-space__content">
+                            <div class="event-space__badge">Ultimate Experience</div>
+                            <h3 class="event-space__name">Full Restaurant Buyout</h3>
+                            <p class="event-space__description">Exclusive use of the entire restaurant including both dining rooms, bar, and kitchen. Ideal for weddings, milestone birthdays, corporate galas, and product launches.</p>
+                            <ul class="event-space__specs">
+                                <li><strong>Capacity:</strong> Up to 48 seated / 70 standing</li>
+                                <li><strong>Minimum Spend:</strong> $15,000 (Sun–Thu) / $25,000 (Fri–Sat)</li>
+                                <li><strong>Menu:</strong> Fully customized, family-style or plated</li>
+                                <li><strong>Amenities:</strong> Full staff, custom florals, AV, late-night license available</li>
+                            </ul>
+                            <a href="#inquire" class="btn btn--primary event-space__cta">Inquire About Buyout</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Types -->
+        <section class="event-types" aria-labelledby="types-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="types-title">Events We Host</h2>
+                    <p class="section-subtitle">Our team specializes in creating memorable moments for every occasion</p>
+                </header>
+
+                <div class="event-types__grid">
+                    <article class="event-type-card" data-animate>
+                        <div class="event-type-card__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4v8M24 36v8M4 24h8M36 24h8M10.5 10.5l5.66 5.66M31.83 31.83l5.66 5.66M10.5 37.5l5.66-5.66M31.83 16.17l5.66-5.66" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <h3 class="event-type-card__title">Weddings & Receptions</h3>
+                        <p class="event-type-card__description">Intimate ceremonies and receptions for up to 48 guests. Custom menus, floral coordination, cake cutting service, and late-night dancing available.</p>
+                        <ul class="event-type-card__features">
+                            <li>Ceremony & reception in one venue</li>
+                            <li>Preferred vendor list provided</li>
+                            <li>Complimentary menu tasting for 2</li>
+                            <li>Late license until 1 AM available</li>
+                        </ul>
+                    </article>
+
+                    <article class="event-type-card" data-animate>
+                        <div class="event-type-card__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4L6 40h36L24 4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M24 16v16M16 24h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="event-type-card__title">Corporate & Business</h3>
+                        <p class="event-type-card__description">Executive dinners, board meetings, client entertainment, and team celebrations. Private room with AV, dedicated service, and discretion guaranteed.</p>
+                        <ul class="event-type-card__features">
+                            <li>AV equipment & high-speed WiFi</li>
+                            <li>Customized printed menus</li>
+                            <li>Wine pairing presentations available</li>
+                            <li>Flexible timing for working meals</li>
+                        </ul>
+                    </article>
+
+                    <article class="event-type-card" data-animate>
+                        <div class="event-type-card__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M24 14v10l7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M16 32c0-4 3-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="event-type-card__title">Birthdays & Anniversaries</h3>
+                        <p class="event-type-card__description">Milestone celebrations with personalized touches. Custom dessert presentations, champagne toasts, and commemorative menu printing.</p>
+                        <ul class="event-type-card__features">
+                            <li>Complimentary champagne toast</li>
+                            <li>Custom anniversary/birthday menus</li>
+                            <li>Special dessert presentation</li>
+                            <li>Photo session coordination</li>
+                        </ul>
+                    </article>
+
+                    <article class="event-type-card" data-animate>
+                        <div class="event-type-card__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M24 8C15.7 8 9 14.7 9 23c0 6.5 4.2 12 6 13.5V40h6v-3.5c1.8-1.5 6-7 6-13.5 0-8.3-6.7-15-15-15z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M24 16v6M16 23h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="event-type-card__title">Wine Dinners & Tastings</h3>
+                        <p class="event-type-card__description">Guided tastings with our sommelier featuring rare vintages, vertical flights, or producer spotlights. Paired with chef's tasting menu.</p>
+                        <ul class="event-type-card__features">
+                            <li>Sommelier-led experience</li>
+                            <li>Rare & library wine access</li>
+                            <li>Printed tasting notes provided</li>
+                            <li>Option for winemaker dinners</li>
+                        </ul>
+                    </article>
+
+                    <article class="event-type-card" data-animate>
+                        <div class="event-type-card__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M10 16h28M10 22h20M10 28h24M10 34h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="event-type-card__title">Cocktail Receptions</h3>
+                        <p class="event-type-card__description">Standing receptions with passed canapés, premium open bar, and action stations. Perfect for networking events and gallery openings.</p>
+                        <ul class="event-type-card__features">
+                            <li>Passed & stationary canapés</li>
+                            <li>Premium bar packages</li>
+                            <li>Raw bar & carving stations available</li>
+                            <li>Custom cocktail creation</li>
+                        </ul>
+                    </article>
+
+                    <article class="event-type-card" data-animate>
+                        <div class="event-type-card__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M8 24c0-8.8 7.2-16 16-16s16 7.2 16 16-7.2 16-16 16S8 32.8 8 24z" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M24 14v20M14 24h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="event-type-card__title">Holiday Parties</h3>
+                        <p class="event-type-card__description">Seasonal celebrations with festive menus, holiday cocktails, and decorative packages. Early booking recommended for December dates.</p>
+                        <ul class="event-type-card__features">
+                            <li>Festive décor packages available</li>
+                            <li>Seasonal tasting menus</li>
+                            <li>Holiday cocktail reception option</li>
+                            <li>Gift coordination services</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Menus -->
+        <section class="event-menus" aria-labelledby="menus-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="menus-title">Sample Event Menus</h2>
+                    <p class="section-subtitle">Starting points for your customized dining experience</p>
+                </header>
+
+                <div class="event-menus__tabs" role="tablist" aria-label="Event menu styles">
+                    <button class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-plated" id="tab-plated">Plated Dinner</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-family" id="tab-family" tabindex="-1">Family Style</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-cocktail" id="tab-cocktail" tabindex="-1">Cocktail Reception</button>
+                </div>
+
+                <div class="menu-panel is-active" role="tabpanel" id="panel-plated" aria-labelledby="tab-plated" data-animate>
+                    <div class="event-menu__sample">
+                        <h4 class="event-menu__course">Amuse-Bouche</h4>
+                        <p class="event-menu__item">Gougère with aged Comté mousse, truffle honey</p>
+
+                        <h4 class="event-menu__course">First Course</h4>
+                        <p class="event-menu__item">Diver scallop crudo, Meyer lemon, caviar, chive oil</p>
+
+                        <h4 class="event-menu__course">Second Course</h4>
+                        <p class="event-menu__item">Lobster bisque, cognac cream, chive, brioche</p>
+
+                        <h4 class="event-menu__course">Palate Cleanser</h4>
+                        <p class="event-menu__item">Yuzu granita, mint</p>
+
+                        <h4 class="event-menu__course">Main Course</h4>
+                        <p class="event-menu__item">Colorado rack of lamb, herb crust, ratatouille, rosemary jus</p>
+
+                        <h4 class="event-menu__course">Dessert</h4>
+                        <p class="event-menu__item">Grand Marnier soufflé, vanilla crème anglaise</p>
+
+                        <h4 class="event-menu__course">Petits Fours</h4>
+                        <p class="event-menu__item">Assorted mignardises with coffee service</p>
+                    </div>
+                </div>
+
+                <div class="menu-panel" role="tabpanel" id="panel-family" aria-labelledby="tab-family" hidden data-animate>
+                    <div class="event-menu__sample">
+                        <h4 class="event-menu__course">To Start (Shared)</h4>
+                        <p class="event-menu__item">Charcuterie & artisan cheese board, house preserves, grilled bread</p>
+                        <p class="event-menu__item">Little Gem Caesar, white anchovy, parmesan frico</p>
+                        <p class="event-menu__item">Roasted beet salad, goat cheese, pistachio, sherry vinaigrette</p>
+
+                        <h4 class="event-menu__course">Mains (Shared Platters)</h4>
+                        <p class="event-menu__item">Whole roasted chicken, pommes dauphinoise, seasonal vegetables</p>
+                        <p class="event-menu__item">Branzino en papillote, fennel, tomato, olives, herbs</p>
+                        <p class="event-menu__item">Truffle ricotta gnocchi, black truffle, parmesan cream (vegetarian)</p>
+
+                        <h4 class="event-menu__course">Dessert (Shared)</h4>
+                        <p class="event-menu__item">Seasonal fruit tart, crème brûlée, chocolate mousse assortment</p>
+                    </div>
+                </div>
+
+                <div class="menu-panel" role="tabpanel" id="panel-cocktail" aria-labelledby="tab-cocktail" hidden data-animate>
+                    <div class="event-menu__sample">
+                        <h4 class="event-menu__course">Passed Canapés (Select 6)</h4>
+                        <p class="event-menu__item">Oyster on the half shell, mignonette</p>
+                        <p class="event-menu__item">Beef tartare, quail egg, potato chip</p>
+                        <p class="event-menu__item">Hamachi crudo, yuzu, sesame</p>
+                        <p class="event-menu__item">Foie gras terrine, fig, brioche</p>
+                        <p class="event-menu__item">Crab toast, avocado, radish</p>
+                        <p class="event-menu__item">Mushroom vol-au-vent, truffle cream</p>
+                        <p class="event-menu__item">Lamb chop lollipop, mint pesto</p>
+
+                        <h4 class="event-menu__course">Stationary Displays</h4>
+                        <p class="event-menu__item">Artisan cheese & charcuterie station</p>
+                        <p class="event-menu__item">Raw bar: oysters, shrimp, crab, ceviche</p>
+                        <p class="event-menu__item">Carving station: prime rib, horseradish cream</p>
+
+                        <h4 class="event-menu__course">Sweet Bites</h4>
+                        <p class="event-menu__item">Chocolate truffles, macarons, madeleines</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inquire Form -->
+        <section class="event-inquire" id="inquire" aria-labelledby="inquire-title">
+            <div class="container">
+                <div class="event-inquire__grid">
+                    <div class="event-inquire__info" data-animate>
+                        <h2 class="event-inquire__title" id="inquire-title">Plan Your Event</h2>
+                        <p class="event-inquire__description">Share your vision with us and our events team will create a personalized proposal within 24 hours.</p>
+
+                        <ul class="event-inquire__highlights">
+                            <li>Dedicated event coordinator</li>
+                            <li>Custom menu development</li>
+                            <li>Floral & décor coordination</li>
+                            <li>AV & technical support</li>
+                            <li>Complimentary menu tasting (events 20+)</li>
+                            <li>Flexible payment terms</li>
+                        </ul>
+
+                        <div class="event-inquire__contact">
+                            <h3 class="event-inquire__contact-title">Prefer to Call?</h3>
+                            <p class="event-inquire__contact-text">Speak directly with our Events Director</p>
+                            <a href="tel:+15550192837" class="event-inquire__phone">(555) 019-2837 ext. 2</a>
+                            <p class="event-inquire__hours">Mon–Fri, 10 AM – 6 PM</p>
+                        </div>
+                    </div>
+
+                    <form class="event-inquire__form" id="event-form" novalidate data-animate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="event-name" class="form-label">Full Name <span class="required" aria-hidden="true">*</span></label>
+                                <input type="text" id="event-name" name="name" class="form-input" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="event-email" class="form-label">Email <span class="required" aria-hidden="true">*</span></label>
+                                <input type="email" id="event-email" name="email" class="form-input" required autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="event-phone" class="form-label">Phone <span class="required" aria-hidden="true">*</span></label>
+                                <input type="tel" id="event-phone" name="phone" class="form-input" required autocomplete="tel">
+                            </div>
+                            <div class="form-group">
+                                <label for="event-type" class="form-label">Event Type <span class="required" aria-hidden="true">*</span></label>
+                                <select id="event-type" name="type" class="form-input" required>
+                                    <option value="">Select event type</option>
+                                    <option value="wedding">Wedding / Reception</option>
+                                    <option value="corporate">Corporate / Business</option>
+                                    <option value="birthday">Birthday / Anniversary</option>
+                                    <option value="wine">Wine Dinner / Tasting</option>
+                                    <option value="cocktail">Cocktail Reception</option>
+                                    <option value="holiday">Holiday Party</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="event-date" class="form-label">Preferred Date <span class="required" aria-hidden="true">*</span></label>
+                                <input type="date" id="event-date" name="date" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="event-guests" class="form-label">Estimated Guests <span class="required" aria-hidden="true">*</span></label>
+                                <input type="number" id="event-guests" name="guests" class="form-input" required min="8" max="70" placeholder="Number of guests">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="event-budget" class="form-label">Budget Per Person (Optional)</label>
+                            <select id="event-budget" name="budget" class="form-input">
+                                <option value="">Select budget range</option>
+                                <option value="150-200">$150–200</option>
+                                <option value="200-300">$200–300</option>
+                                <option value="300-400">$300–400</option>
+                                <option value="400+">$400+</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="event-details" class="form-label">Event Details & Vision <span class="required" aria-hidden="true">*</span></label>
+                            <textarea id="event-details" name="details" class="form-input form-textarea" rows="5" required placeholder="Describe your ideal event: theme, dietary needs, special requests, preferred menu style, etc."></textarea>
+                        </div>
+
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" id="event-terms" name="terms" required>
+                            <label for="event-terms">I understand this is an inquiry, not a confirmed booking <span class="required" aria-hidden="true">*</span></label>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary btn--large btn--block" id="event-submit">
+                            <span class="btn-text">Submit Inquiry</span>
+                            <span class="btn-loading" hidden>Submitting...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-section__content" data-animate>
+                    <h2 class="cta-section__title" id="cta-title">Ready to Celebrate?</h2>
+                    <p class="cta-section__description">Let us help you create an unforgettable experience for you and your guests.</p>
+                    <a href="#inquire" class="btn btn--primary btn--large">Start Planning</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo" aria-label="La Maison - Home">
+                        <span class="footer__logo-mark">LM</span>
+                        <span class="footer__logo-text">La Maison</span>
+                    </a>
+                    <p class="footer__tagline">Fine dining since 1987. Where every meal is a celebration of craft, season, and hospitality.</p>
+                    <div class="footer__social" aria-label="Social media links">
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    </div>
+                </div>
+                <nav class="footer__nav" aria-label="Footer navigation">
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Dining</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="menu.html">Our Menu</a></li>
+                            <li><a href="reservations.html">Reservations</a></li>
+                            <li><a href="order.html">Order Online</a></li>
+                            <li><a href="events.html">Private Events</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">About</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="about.html#team">The Team</a></li>
+                            <li><a href="about.html#sustainability">Sustainability</a></li>
+                            <li><a href="about.html#press">Press & Awards</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Contact</h4>
+                        <address class="footer__contact">
+                            <p>128 Culinary Lane</p>
+                            <p>Downtown District, NY 10001</p>
+                            <p><a href="tel:+15550192837">(555) 019-2837</a></p>
+                            <p><a href="mailto:hello@lamaison.example">hello@lamaison.example</a></p>
+                        </address>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Hours</h4>
+                        <ul class="footer__hours">
+                            <li><span>Tuesday – Thursday</span><span>5:30 PM – 10:00 PM</span></li>
+                            <li><span>Friday – Saturday</span><span>5:30 PM – 11:00 PM</span></li>
+                            <li><span>Sunday – Monday</span><span>Closed</span></li>
+                            <li class="footer__hours-note">*Last seating 90 minutes before close</li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 La Maison. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
