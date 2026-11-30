@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order online from La Maison - Fine dining takeout and pickup. Browse our seasonal menu and place your order for pickup.">
+    <title>Order Online | La Maison</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="order">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="index.html" class="nav__logo" aria-label="La Maison - Home">
+                <span class="nav__logo-mark">LM</span>
+                <span class="nav__logo-text">La Maison</span>
+            </a>
+
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav__link" role="menuitem">Home</a></li>
+                <li role="none"><a href="menu.html" class="nav__link" role="menuitem">Menu</a></li>
+                <li role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
+                <li role="none"><a href="events.html" class="nav__link" role="menuitem">Events</a></li>
+                <li role="none"><a href="reservations.html" class="nav__link nav__link--cta" role="menuitem">Reservations</a></li>
+                <li role="none"><a href="order.html" class="nav__link nav__link--order" role="menuitem" aria-current="page">Order Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="page-header__background" aria-hidden="true"></div>
+            <div class="page-header__overlay" aria-hidden="true"></div>
+            <div class="container page-header__content">
+                <p class="page-header__tagline">Takeout & Pickup</p>
+                <h1 class="page-header__title" id="page-title">Order Online</h1>
+                <p class="page-header__description">Enjoy La Maison at home. Our takeout menu features select dishes from our seasonal offerings, packaged with care for pickup.</p>
+            </div>
+        </section>
+
+        <!-- Order Info Banner -->
+        <section class="order-banner" aria-labelledby="order-banner-title">
+            <div class="container">
+                <div class="order-banner__grid">
+                    <div class="order-banner__item">
+                        <div class="order-banner__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                        </div>
+                        <div class="order-banner__text">
+                            <strong>Pickup Hours</strong>
+                            <span>Tue–Sat 4:00–9:30 PM</span>
+                        </div>
+                    </div>
+                    <div class="order-banner__item">
+                        <div class="order-banner__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
+                        <div class="order-banner__text">
+                            <strong>Ready In</strong>
+                            <span>30–45 minutes</span>
+                        </div>
+                    </div>
+                    <div class="order-banner__item">
+                        <div class="order-banner__icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <div class="order-banner__text">
+                            <strong>Minimum Order</strong>
+                            <span>$35</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Categories Tabs -->
+        <section class="order-menu" aria-labelledby="order-menu-title">
+            <div class="container">
+                <div class="order-menu__header">
+                    <div class="order-menu__tabs" role="tablist" aria-label="Takeout menu categories">
+                        <button class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-takeout-starters" id="tab-takeout-starters">Starters</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-takeout-mains" id="tab-takeout-mains" tabindex="-1">Mains</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-takeout-sides" id="tab-takeout-sides" tabindex="-1">Sides</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-takeout-desserts" id="tab-takeout-desserts" tabindex="-1">Desserts</button>
+                        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-takeout-wine" id="tab-takeout-wine" tabindex="-1">Wine</button>
+                    </div>
+                </div>
+
+                <!-- Starters -->
+                <div class="menu-panel is-active" role="tabpanel" id="panel-takeout-starters" aria-labelledby="tab-takeout-starters" data-animate>
+                    <div class="menu-items-grid">
+                        <article class="menu-item-card" data-category="starters">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #8B7355 0%, #6B5B4A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">French Onion Soup</h3>
+                                    <span class="menu-item-card__price">$16</span>
+                                </div>
+                                <p class="menu-item-card__description">Caramelized onions, beef consommé, Gruyère, crouton. Packaged separately for reheating.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">GF*</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="french-onion" data-name="French Onion Soup" data-price="16" data-category="starters" aria-label="Add French Onion Soup to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="starters">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #7D5A50 0%, #5C443A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Burrata & Heirloom Tomatoes</h3>
+                                    <span class="menu-item-card__price">$20</span>
+                                </div>
+                                <p class="menu-item-card__description">Creamy burrata, compressed heirloom tomatoes, basil oil, aged balsamic, grilled sourdough.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="burrata" data-name="Burrata & Heirloom Tomatoes" data-price="20" data-category="starters" aria-label="Add Burrata to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="starters">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #A67C52 0%, #8B6B45 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Hamachi Crudo</h3>
+                                    <span class="menu-item-card__price">$24</span>
+                                </div>
+                                <p class="menu-item-card__description">Yuzu kosho, cucumber, radish, shiso, toasted sesame. Served chilled with sauce on side.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="hamachi" data-name="Hamachi Crudo" data-price="24" data-category="starters" aria-label="Add Hamachi Crudo to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="starters">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #6B5B4A 0%, #4A3F37 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Wild Mushroom Vol-au-Vent</h3>
+                                    <span class="menu-item-card__price">$20</span>
+                                </div>
+                                <p class="menu-item-card__description">Foraged mushrooms, truffle cream, puff pastry, chervil. Reheat in oven for best results.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="mushroom-vol" data-name="Wild Mushroom Vol-au-Vent" data-price="20" data-category="starters" aria-label="Add Mushroom Vol-au-Vent to order">Add</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Mains -->
+                <div class="menu-panel" role="tabpanel" id="panel-takeout-mains" aria-labelledby="tab-takeout-mains" hidden data-animate>
+                    <div class="menu-items-grid">
+                        <article class="menu-item-card" data-category="mains">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #8B7355 0%, #6B5B4A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Wagyu Beef Bourguignon</h3>
+                                    <span class="menu-item-card__price">$65</span>
+                                </div>
+                                <p class="menu-item-card__description">A5 Miyazaki wagyu, pearl onions, mushrooms, lardons, truffle pomme purée. Reheat gently.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="wagyu-bourg" data-name="Wagyu Beef Bourguignon" data-price="65" data-category="mains" aria-label="Add Wagyu Beef Bourguignon to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="mains">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #A67C52 0%, #8B6B45 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Pan-Seared Scallops</h3>
+                                    <span class="menu-item-card__price">$45</span>
+                                </div>
+                                <p class="menu-item-card__description">Cauliflower purée, pancetta, pearl onions, truffle vinaigrette. Scallops packed separately for quick sear at home.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="scallops" data-name="Pan-Seared Scallops" data-price="45" data-category="mains" aria-label="Add Pan-Seared Scallops to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="mains">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #7D5A50 0%, #5C443A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Truffle Ricotta Gnocchi</h3>
+                                    <span class="menu-item-card__price">$32</span>
+                                </div>
+                                <p class="menu-item-card__description">House-made gnocchi, black truffle, parmesan cream, chives. Reheat in simmering water 2 minutes.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="gnocchi" data-name="Truffle Ricotta Gnocchi" data-price="32" data-category="mains" aria-label="Add Truffle Ricotta Gnocchi to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="mains">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #6B5B4A 0%, #4A3F37 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Roasted Cauliflower Steak</h3>
+                                    <span class="menu-item-card__price">$28</span>
+                                </div>
+                                <p class="menu-item-card__description">Romesco sauce, marcona almonds, raisins, parsley, lemon. Served room temp or reheated.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">VG</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="cauliflower" data-name="Roasted Cauliflower Steak" data-price="28" data-category="mains" aria-label="Add Cauliflower Steak to order">Add</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Sides -->
+                <div class="menu-panel" role="tabpanel" id="panel-takeout-sides" aria-labelledby="tab-takeout-sides" hidden data-animate>
+                    <div class="menu-items-grid">
+                        <article class="menu-item-card" data-category="sides">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #A67C52 0%, #8B6B45 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Truffle Pomme Purée</h3>
+                                    <span class="menu-item-card__price">$12</span>
+                                </div>
+                                <p class="menu-item-card__description">Silky potato purée, black truffle, chives.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="truffle-potato" data-name="Truffle Pomme Purée" data-price="12" data-category="sides" aria-label="Add Truffle Pomme Purée to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="sides">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #7D5A50 0%, #5C443A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Haricots Verts</h3>
+                                    <span class="menu-item-card__price">$10</span>
+                                </div>
+                                <p class="menu-item-card__description">French green beans, shallots, toasted almonds, lemon.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">VG</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="haricots" data-name="Haricots Verts" data-price="10" data-category="sides" aria-label="Add Haricots Verts to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="sides">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #6B5B4A 0%, #4A3F37 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Grilled Sourdough & Butter</h3>
+                                    <span class="menu-item-card__price">$8</span>
+                                </div>
+                                <p class="menu-item-card__description">House-baked sourdough, cultured butter, sea salt.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="sourdough" data-name="Grilled Sourdough & Butter" data-price="8" data-category="sides" aria-label="Add Sourdough to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="sides">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #8B7355 0%, #6B5B4A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Seasonal Vegetables</h3>
+                                    <span class="menu-item-card__price">$12</span>
+                                </div>
+                                <p class="menu-item-card__description">Market selection, herb oil, flaky salt.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">VG</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="veg" data-name="Seasonal Vegetables" data-price="12" data-category="sides" aria-label="Add Seasonal Vegetables to order">Add</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-panel" role="tabpanel" id="panel-takeout-desserts" aria-labelledby="tab-takeout-desserts" hidden data-animate>
+                    <div class="menu-items-grid">
+                        <article class="menu-item-card" data-category="desserts">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #8B7355 0%, #6B5B4A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Chocolate Tart</h3>
+                                    <span class="menu-item-card__price">$14</span>
+                                </div>
+                                <p class="menu-item-card__description">70% Valrhona chocolate, salted caramel, whipped crème fraîche. Served chilled.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                    <span class="menu-tag">GF*</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="choc-tart" data-name="Chocolate Tart" data-price="14" data-category="desserts" aria-label="Add Chocolate Tart to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="desserts">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #A67C52 0%, #8B6B45 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Crème Brûlée</h3>
+                                    <span class="menu-item-card__price">$12</span>
+                                </div>
+                                <p class="menu-item-card__description">Classic vanilla bean, seasonal berries, shortbread cookie. Torch at home or enjoy chilled.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="creme-brulee" data-name="Crème Brûlée" data-price="12" data-category="desserts" aria-label="Add Crème Brûlée to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="desserts">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #7D5A50 0%, #5C443A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Tarte Tatin</h3>
+                                    <span class="menu-item-card__price">$14</span>
+                                </div>
+                                <p class="menu-item-card__description">Caramelized apples, puff pastry, calvados crème fraîche. Reheat in oven.</p>
+                                <div class="menu-item-card__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="tarte-tatin" data-name="Tarte Tatin" data-price="14" data-category="desserts" aria-label="Add Tarte Tatin to order">Add</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Wine -->
+                <div class="menu-panel" role="tabpanel" id="panel-takeout-wine" aria-labelledby="tab-takeout-wine" hidden data-animate>
+                    <div class="menu-items-grid">
+                        <article class="menu-item-card" data-category="wine">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #C8A96E 0%, #A68B52 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Bollinger Special Cuvée</h3>
+                                    <span class="menu-item-card__price">$140</span>
+                                </div>
+                                <p class="menu-item-card__description">Champagne, France — Full bottle. Rich, brioche notes, fine bubbles.</p>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="bollinger" data-name="Bollinger Special Cuvée" data-price="140" data-category="wine" aria-label="Add Bollinger to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="wine">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #E8D5B7 0%, #DCC48E 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Château Smith Haut Lafitte Blanc</h3>
+                                    <span class="menu-item-card__price">$110</span>
+                                </div>
+                                <p class="menu-item-card__description">Pessac-Léognan, Bordeaux — Full bottle. Sauvignon/Sémillon, citrus, texture.</p>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="smith-haut" data-name="Château Smith Haut Lafitte Blanc" data-price="110" data-category="wine" aria-label="Add Smith Haut Lafitte to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="wine">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #7D5A50 0%, #5C443A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Château de Beaucastel Châteauneuf-du-Pape</h3>
+                                    <span class="menu-item-card__price">$130</span>
+                                </div>
+                                <p class="menu-item-card__description">Rhône, France — Full bottle. Grenache blend, garrigue, dark fruit, spice.</p>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="beaucastel" data-name="Château de Beaucastel Châteauneuf-du-Pape" data-price="130" data-category="wine" aria-label="Add Beaucastel to order">Add</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item-card" data-category="wine">
+                            <div class="menu-item-card__image" aria-hidden="true" style="background: linear-gradient(135deg, #8B7355 0%, #6B5B4A 100%);"></div>
+                            <div class="menu-item-card__content">
+                                <div class="menu-item-card__header">
+                                    <h3 class="menu-item-card__name">Opus One 2018</h3>
+                                    <span class="menu-item-card__price">$425</span>
+                                </div>
+                                <p class="menu-item-card__description">Napa Valley, USA — Full bottle. Iconic blend, blackberry, cedar, velvety.</p>
+                                <button class="btn btn--primary btn--small menu-item-card__add" data-id="opus-one" data-name="Opus One 2018" data-price="425" data-category="wine" aria-label="Add Opus One to order">Add</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Drawer -->
+        <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" role="dialog" aria-modal="true">
+            <div class="cart-drawer__header">
+                <h2 class="cart-drawer__title">Your Order</h2>
+                <button class="cart-drawer__close" id="cart-close" aria-label="Close cart">&times;</button>
+            </div>
+            <div class="cart-drawer__body">
+                <ul class="cart-drawer__items" id="cart-items"></ul>
+                <div class="cart-drawer__empty" id="cart-empty">
+                    <p>Your cart is empty</p>
+                    <p class="cart-drawer__empty-hint">Add items from the menu to get started</p>
+                </div>
+            </div>
+            <div class="cart-drawer__footer" id="cart-footer" hidden>
+                <div class="cart-drawer__totals">
+                    <div class="cart-drawer__total-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div class="cart-drawer__total-row">
+                        <span>Tax (8.875%)</span>
+                        <span id="cart-tax">$0.00</span>
+                    </div>
+                    <div class="cart-drawer__total-row cart-drawer__total-row--final">
+                        <span>Total</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+                </div>
+                <p class="cart-drawer__minimum" id="cart-minimum">Minimum order $35. Add <span id="cart-minimum-remaining">$35.00</span> more.</p>
+                <button class="btn btn--primary btn--large btn--block" id="checkout-btn" disabled>Proceed to Checkout</button>
+            </div>
+        </aside>
+        <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+
+        <!-- Pickup Info -->
+        <section class="pickup-info" aria-labelledby="pickup-title">
+            <div class="container">
+                <div class="pickup-info__grid">
+                    <article class="pickup-info__card" data-animate>
+                        <h3 class="pickup-info__title">How It Works</h3>
+                        <ol class="pickup-info__steps">
+                            <li>
+                                <span class="pickup-info__step-number">1</span>
+                                <div>
+                                    <strong>Build Your Order</strong>
+                                    <p>Browse our takeout menu and add items to your cart. Minimum order $35.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="pickup-info__step-number">2</span>
+                                <div>
+                                    <strong>Choose Pickup Time</strong>
+                                    <p>Select a 15-minute pickup window between 4:00–9:30 PM, Tuesday–Saturday.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="pickup-info__step-number">3</span>
+                                <div>
+                                    <strong>Pay Securely</strong>
+                                    <p>Complete checkout with credit card. Your card is charged at pickup.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="pickup-info__step-number">4</span>
+                                <div>
+                                    <strong>Pick Up & Enjoy</strong>
+                                    <p>Pull up to our designated pickup spot. We'll bring your order to you.</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </article>
+                    <article class="pickup-info__card" data-animate>
+                        <h3 class="pickup-info__title">Reheating Instructions</h3>
+                        <ul class="pickup-info__tips">
+                            <li><strong>Soups & Stews:</strong> Stovetop over medium heat, stir occasionally</li>
+                            <li><strong>Mains (proteins):</strong> Oven at 300°F, covered, 10–15 minutes</li>
+                            <li><strong>Pasta & Gnocchi:</strong> Simmering water 2 minutes, or microwave 1 minute</li>
+                            <li><strong>Vegetables:</strong> Enjoy room temperature or quick sauté</li>
+                            <li><strong>Desserts:</strong> Most served chilled; Tarte Tatin reheat 300°F for 8 min</li>
+                        </ul>
+                        <div class="pickup-info__note">
+                            <p>All items are packaged in compostable containers with reheating cards included.</p>
+                        </div>
+                    </article>
+                    <article class="pickup-info__card" data-animate>
+                        <h3 class="pickup-info__title">Pickup Details</h3>
+                        <address class="pickup-info__address">
+                            <p><strong>La Maison</strong></p>
+                            <p>128 Culinary Lane</p>
+                            <p>Downtown District, NY 10001</p>
+                        </address>
+                        <div class="pickup-info__instructions">
+                            <p><strong>Curbside Pickup:</strong> Park in designated "La Maison Takeout" spots on Culinary Lane. Text us at <a href="sms:+15550192837">(555) 019-2837</a> with your name and spot number.</p>
+                            <p><strong>Walk-In:</strong> Enter through main entrance, follow signs to Takeout Counter.</p>
+                        </div>
+                        <p class="pickup-info__phone">Questions? Call <a href="tel:+15550192837">(555) 019-2837</a></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA for Dine-In -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-section__content" data-animate>
+                    <h2 class="cta-section__title" id="cta-title">Prefer to Dine In?</h2>
+                    <p class="cta-section__description">Experience the full La Maison menu and wine program in our dining room</p>
+                    <div class="cta-section__actions">
+                        <a href="reservations.html" class="btn btn--primary btn--large">Reserve a Table</a>
+                        <a href="menu.html" class="btn btn--outline btn--large">View Full Menu</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo" aria-label="La Maison - Home">
+                        <span class="footer__logo-mark">LM</span>
+                        <span class="footer__logo-text">La Maison</span>
+                    </a>
+                    <p class="footer__tagline">Fine dining since 1987. Where every meal is a celebration of craft, season, and hospitality.</p>
+                    <div class="footer__social" aria-label="Social media links">
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    </div>
+                </div>
+                <nav class="footer__nav" aria-label="Footer navigation">
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Dining</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="menu.html">Our Menu</a></li>
+                            <li><a href="reservations.html">Reservations</a></li>
+                            <li><a href="order.html">Order Online</a></li>
+                            <li><a href="events.html">Private Events</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">About</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="about.html#team">The Team</a></li>
+                            <li><a href="about.html#sustainability">Sustainability</a></li>
+                            <li><a href="about.html#press">Press & Awards</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Contact</h4>
+                        <address class="footer__contact">
+                            <p>128 Culinary Lane</p>
+                            <p>Downtown District, NY 10001</p>
+                            <p><a href="tel:+15550192837">(555) 019-2837</a></p>
+                            <p><a href="mailto:hello@lamaison.example">hello@lamaison.example</a></p>
+                        </address>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Hours</h4>
+                        <ul class="footer__hours">
+                            <li><span>Tuesday – Thursday</span><span>5:30 PM – 10:00 PM</span></li>
+                            <li><span>Friday – Saturday</span><span>5:30 PM – 11:00 PM</span></li>
+                            <li><span>Sunday – Monday</span><span>Closed</span></li>
+                            <li class="footer__hours-note">*Last seating 90 minutes before close</li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 La Maison. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
