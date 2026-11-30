@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve a table at La Maison - Fine dining restaurant. Book your unforgettable evening with our easy online reservation system.">
+    <title>Reservations | La Maison</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="reservations">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="index.html" class="nav__logo" aria-label="La Maison - Home">
+                <span class="nav__logo-mark">LM</span>
+                <span class="nav__logo-text">La Maison</span>
+            </a>
+
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav__link" role="menuitem">Home</a></li>
+                <li role="none"><a href="menu.html" class="nav__link" role="menuitem">Menu</a></li>
+                <li role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
+                <li role="none"><a href="events.html" class="nav__link" role="menuitem">Events</a></li>
+                <li role="none"><a href="reservations.html" class="nav__link" role="menuitem" aria-current="page">Reservations</a></li>
+                <li role="none"><a href="order.html" class="nav__link nav__link--order" role="menuitem">Order Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="page-header__background" aria-hidden="true"></div>
+            <div class="page-header__overlay" aria-hidden="true"></div>
+            <div class="container page-header__content">
+                <p class="page-header__tagline">Book Your Table</p>
+                <h1 class="page-header__title" id="page-title">Reservations</h1>
+                <p class="page-header__description">Secure your place at our table. Reservations open 30 days in advance. For parties of 7 or more, please contact us directly.</p>
+            </div>
+        </section>
+
+        <!-- Reservation Form -->
+        <section class="reservation-section" aria-labelledby="reservation-title">
+            <div class="container">
+                <div class="reservation__grid">
+                    <!-- Form Side -->
+                    <div class="reservation__form-wrapper" data-animate>
+                        <header class="reservation__header">
+                            <h2 class="reservation__title" id="reservation-title">Request a Reservation</h2>
+                            <p class="reservation__subtitle">Complete the form below and we'll confirm your booking via email within 2 hours.</p>
+                        </header>
+
+                        <form class="reservation-form" id="reservation-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reservation-name" class="form-label">Full Name <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="text" id="reservation-name" name="name" class="form-input" required autocomplete="name" placeholder="John Smith">
+                                </div>
+                                <div class="form-group">
+                                    <label for="reservation-email" class="form-label">Email <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="email" id="reservation-email" name="email" class="form-input" required autocomplete="email" placeholder="john@example.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reservation-phone" class="form-label">Phone <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="tel" id="reservation-phone" name="phone" class="form-input" required autocomplete="tel" placeholder="(555) 000-0000">
+                                </div>
+                                <div class="form-group">
+                                    <label for="reservation-party" class="form-label">Party Size <span class="required" aria-hidden="true">*</span></label>
+                                    <select id="reservation-party" name="party" class="form-input" required>
+                                        <option value="">Select party size</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2" selected>2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reservation-date" class="form-label">Date <span class="required" aria-hidden="true">*</span></label>
+                                    <input type="date" id="reservation-date" name="date" class="form-input" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reservation-time" class="form-label">Time <span class="required" aria-hidden="true">*</span></label>
+                                    <select id="reservation-time" name="time" class="form-input" required>
+                                        <option value="">Select time</option>
+                                        <optgroup label="Early Dining">
+                                            <option value="17:30">5:30 PM</option>
+                                            <option value="18:00">6:00 PM</option>
+                                            <option value="18:30">6:30 PM</option>
+                                        </optgroup>
+                                        <optgroup label="Prime Time">
+                                            <option value="19:00">7:00 PM</option>
+                                            <option value="19:30">7:30 PM</option>
+                                            <option value="20:00">8:00 PM</option>
+                                            <option value="20:30">8:30 PM</option>
+                                        </optgroup>
+                                        <optgroup label="Late Dining">
+                                            <option value="21:00">9:00 PM</option>
+                                            <option value="21:30">9:30 PM</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservation-occasion" class="form-label">Occasion (Optional)</label>
+                                <select id="reservation-occasion" name="occasion" class="form-input">
+                                    <option value="">Select occasion</option>
+                                    <option value="anniversary">Anniversary</option>
+                                    <option value="birthday">Birthday</option>
+                                    <option value="business">Business Dinner</option>
+                                    <option value="date-night">Date Night</option>
+                                    <option value="celebration">Special Celebration</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reservation-requests" class="form-label">Special Requests (Optional)</label>
+                                <textarea id="reservation-requests" name="requests" class="form-input form-textarea" rows="4" placeholder="Dietary restrictions, seating preferences, accessibility needs, etc."></textarea>
+                            </div>
+
+                            <div class="form-group form-checkbox">
+                                <input type="checkbox" id="reservation-terms" name="terms" required>
+                                <label for="reservation-terms">I agree to the <a href="#">cancellation policy</a> and <a href="#">terms of service</a> <span class="required" aria-hidden="true">*</span></label>
+                            </div>
+
+                            <div class="form-group form-checkbox">
+                                <input type="checkbox" id="reservation-newsletter" name="newsletter">
+                                <label for="reservation-newsletter">Keep me updated on seasonal menus and special events</label>
+                            </div>
+
+                            <button type="submit" class="btn btn--primary btn--large reservation-form__submit" id="reservation-submit">
+                                <span class="btn-text">Request Reservation</span>
+                                <span class="btn-loading" hidden>Submitting...</span>
+                            </button>
+
+                            <p class="reservation-form__note">Your reservation is not confirmed until you receive a confirmation email from us. For immediate assistance, call <a href="tel:+15550192837">(555) 019-2837</a>.</p>
+                        </form>
+                    </div>
+
+                    <!-- Info Side -->
+                    <aside class="reservation__info" data-animate>
+                        <div class="reservation__card">
+                            <h3 class="reservation__card-title">Reservation Policies</h3>
+                            <dl class="reservation__policy-list">
+                                <div class="reservation__policy">
+                                    <dt class="reservation__policy-term">Booking Window</dt>
+                                    <dd class="reservation__policy-def">Reservations available 30 days in advance. Same-day reservations accepted by phone only.</dd>
+                                </div>
+                                <div class="reservation__policy">
+                                    <dt class="reservation__policy-term">Cancellation Policy</dt>
+                                    <dd class="reservation__policy-def">Please cancel or modify at least 24 hours in advance. Late cancellations (under 24 hours) incur a $50 per person fee. No-shows: $75 per person.</dd>
+                                </div>
+                                <div class="reservation__policy">
+                                    <dt class="reservation__policy-term">Grace Period</dt>
+                                    <dd class="reservation__policy-def">We hold tables for 15 minutes past your reservation time. Please call if running late.</dd>
+                                </div>
+                                <div class="reservation__policy">
+                                    <dt class="reservation__policy-term">Large Parties</dt>
+                                    <dd class="reservation__policy-def">7+ guests require a prix fixe menu and credit card guarantee. Contact us directly to arrange.</dd>
+                                </div>
+                                <div class="reservation__policy">
+                                    <dt class="reservation__policy-term">Dress Code</dt>
+                                    <dd class="reservation__policy-def">Smart casual. No athletic wear, flip-flops, or beach attire. Jackets preferred for gentlemen.</dd>
+                                </div>
+                                <div class="reservation__policy">
+                                    <dt class="reservation__policy-term">Children</dt>
+                                    <dd class="reservation__policy-def">Children 10+ welcome. We do not offer a children's menu or high chairs.</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <div class="reservation__card reservation__card--contact">
+                            <h3 class="reservation__card-title">Private Dining</h3>
+                            <p class="reservation__card-text">Planning a special event? Our private dining room accommodates up to 16 guests, and our entire restaurant can be reserved for up to 48.</p>
+                            <a href="events.html" class="btn btn--outline btn--block">Explore Private Events</a>
+                        </div>
+
+                        <div class="reservation__card reservation__card--hours">
+                            <h3 class="reservation__card-title">Dining Hours</h3>
+                            <ul class="reservation__hours-list">
+                                <li><span>Tuesday – Thursday</span><span>5:30 PM – 10:00 PM</span></li>
+                                <li><span>Friday – Saturday</span><span>5:30 PM – 11:00 PM</span></li>
+                                <li><span>Sunday – Monday</span><span>Closed</span></li>
+                            </ul>
+                            <p class="reservation__hours-note">Last seating 90 minutes before close. Kitchen closes 30 minutes prior.</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alternative Booking -->
+        <section class="booking-alt" aria-labelledby="booking-alt-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="booking-alt-title">Other Ways to Book</h2>
+                    <p class="section-subtitle">Prefer to speak with us directly?</p>
+                </header>
+                <div class="booking-alt__grid">
+                    <article class="booking-alt__card" data-animate>
+                        <div class="booking-alt__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4v8M24 36v8M4 24h8M36 24h8M10.5 10.5l5.66 5.66M31.83 31.83l5.66 5.66M10.5 37.5l5.66-5.66M31.83 16.17l5.66-5.66" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="booking-alt__title">Call Us</h3>
+                        <p class="booking-alt__description">Speak directly with our reservation team for immediate confirmation and special requests.</p>
+                        <a href="tel:+15550192837" class="booking-alt__link">(555) 019-2837</a>
+                        <p class="booking-alt__hours">During business hours</p>
+                    </article>
+                    <article class="booking-alt__card" data-animate>
+                        <div class="booking-alt__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <rect x="6" y="10" width="36" height="28" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                                <path d="M10 16h28M10 22h20M10 28h24M10 34h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="booking-alt__title">Email Us</h3>
+                        <p class="booking-alt__description">For large parties, private events, or questions about our policies.</p>
+                        <a href="mailto:reservations@lamaison.example" class="booking-alt__link">reservations@lamaison.example</a>
+                        <p class="booking-alt__hours">Response within 2 hours</p>
+                    </article>
+                    <article class="booking-alt__card" data-animate>
+                        <div class="booking-alt__icon" aria-hidden="true">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <path d="M24 4C13.7 4 5.5 12.2 5.5 22.5c0 7.2 4.8 13.5 11 16.5 0.8 0.4 1.4-0.4 1.4-1v-6c0-4.5 2.5-8 6-8 1.8 0 3.5 0.8 4.5 2 1-1.2 2.7-2 4.5-2 3.5 0 6 3.5 6 8v6c0 1.4 0.6 2.2 1.4 1 6.2-3 11-9.3 11-16.5C42.5 12.2 34.3 4 24 4z" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                        <h3 class="booking-alt__title">Gift Cards</h3>
+                        <p class="booking-alt__description">Give the gift of an exceptional dining experience. Digital delivery available instantly.</p>
+                        <a href="#" class="booking-alt__link">Purchase Gift Card</a>
+                        <p class="booking-alt__hours">Never expire, fully transferable</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-section__content" data-animate>
+                    <h2 class="cta-section__title" id="cta-title">Questions Before Booking?</h2>
+                    <p class="cta-section__description">Our team is happy to assist with any special arrangements or inquiries.</p>
+                    <a href="tel:+15550192837" class="btn btn--primary btn--large">Call Us Directly</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo" aria-label="La Maison - Home">
+                        <span class="footer__logo-mark">LM</span>
+                        <span class="footer__logo-text">La Maison</span>
+                    </a>
+                    <p class="footer__tagline">Fine dining since 1987. Where every meal is a celebration of craft, season, and hospitality.</p>
+                    <div class="footer__social" aria-label="Social media links">
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    </div>
+                </div>
+                <nav class="footer__nav" aria-label="Footer navigation">
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Dining</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="menu.html">Our Menu</a></li>
+                            <li><a href="reservations.html">Reservations</a></li>
+                            <li><a href="order.html">Order Online</a></li>
+                            <li><a href="events.html">Private Events</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">About</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="about.html#team">The Team</a></li>
+                            <li><a href="about.html#sustainability">Sustainability</a></li>
+                            <li><a href="about.html#press">Press & Awards</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Contact</h4>
+                        <address class="footer__contact">
+                            <p>128 Culinary Lane</p>
+                            <p>Downtown District, NY 10001</p>
+                            <p><a href="tel:+15550192837">(555) 019-2837</a></p>
+                            <p><a href="mailto:hello@lamaison.example">hello@lamaison.example</a></p>
+                        </address>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Hours</h4>
+                        <ul class="footer__hours">
+                            <li><span>Tuesday – Thursday</span><span>5:30 PM – 10:00 PM</span></li>
+                            <li><span>Friday – Saturday</span><span>5:30 PM – 11:00 PM</span></li>
+                            <li><span>Sunday – Monday</span><span>Closed</span></li>
+                            <li class="footer__hours-note">*Last seating 90 minutes before close</li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 La Maison. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
