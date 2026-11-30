@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Maison Menu - Seasonal French-inspired cuisine featuring locally-sourced ingredients. View our tasting menu, à la carte options, and curated wine selection.">
+    <title>Menu | La Maison</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="menu">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="index.html" class="nav__logo" aria-label="La Maison - Home">
+                <span class="nav__logo-mark">LM</span>
+                <span class="nav__logo-text">La Maison</span>
+            </a>
+
+            <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+                <span class="nav__toggle-icon"></span>
+            </button>
+
+            <ul class="nav__menu" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" class="nav__link" role="menuitem">Home</a></li>
+                <li role="none"><a href="menu.html" class="nav__link" role="menuitem" aria-current="page">Menu</a></li>
+                <li role="none"><a href="about.html" class="nav__link" role="menuitem">About</a></li>
+                <li role="none"><a href="events.html" class="nav__link" role="menuitem">Events</a></li>
+                <li role="none"><a href="reservations.html" class="nav__link nav__link--cta" role="menuitem">Reservations</a></li>
+                <li role="none"><a href="order.html" class="nav__link nav__link--order" role="menuitem">Order Online</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="page-header__background" aria-hidden="true"></div>
+            <div class="page-header__overlay" aria-hidden="true"></div>
+            <div class="container page-header__content">
+                <p class="page-header__tagline">Our Offerings</p>
+                <h1 class="page-header__title" id="page-title">Seasonal Menu</h1>
+                <p class="page-header__description">Crafted daily with the finest local ingredients. Our menu evolves with the seasons to bring you the most exceptional flavors at their peak.</p>
+            </div>
+        </section>
+
+        <!-- Tasting Menu -->
+        <section class="tasting-menu" aria-labelledby="tasting-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="tasting-title">The Tasting Experience</h2>
+                    <p class="section-subtitle">Our chef's curated journey through the season's best</p>
+                </header>
+
+                <div class="tasting-menu__options">
+                    <article class="tasting-option" data-animate>
+                        <div class="tasting-option__header">
+                            <div class="tasting-option__icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 8C15.7 8 9 14.7 9 23c0 6.5 4.2 12 6 13.5V40h6v-3.5c1.8-1.5 6-7 6-13.5 0-8.3-6.7-15-15-15z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M24 16v6M16 23h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tasting-option__info">
+                                <h3 class="tasting-option__name">Seasonal Tasting Menu</h3>
+                                <p class="tasting-option__description">Seven courses showcasing the season's finest ingredients</p>
+                            </div>
+                        </div>
+                        <div class="tasting-option__details">
+                            <div class="tasting-option__price">
+                                <span class="tasting-option__amount">$185</span>
+                                <span class="tasting-option__per">per person</span>
+                            </div>
+                            <div class="tasting-option__addons">
+                                <span class="tasting-addon">Wine Pairing <span class="tasting-addon__price">+$125</span></span>
+                                <span class="tasting-addon">Reserve Pairing <span class="tasting-addon__price">+$250</span></span>
+                                <span class="tasting-addon">Non-Alcoholic <span class="tasting-addon__price">+$65</span></span>
+                            </div>
+                        </div>
+                        <a href="reservations.html" class="btn btn--primary tasting-option__cta">Reserve Tasting</a>
+                    </article>
+
+                    <article class="tasting-option tasting-option--featured" data-animate>
+                        <div class="tasting-option__badge">Chef's Choice</div>
+                        <div class="tasting-option__header">
+                            <div class="tasting-option__icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 4L6 40h36L24 4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M24 16v16M16 24h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tasting-option__info">
+                                <h3 class="tasting-option__name">Chef's Table Experience</h3>
+                                <p class="tasting-option__description">Nine courses with kitchen interaction, reserved for 2-4 guests</p>
+                            </div>
+                        </div>
+                        <div class="tasting-option__details">
+                            <div class="tasting-option__price">
+                                <span class="tasting-option__amount">$295</span>
+                                <span class="tasting-option__per">per person</span>
+                            </div>
+                            <div class="tasting-option__addons">
+                                <span class="tasting-addon">Wine Pairing <span class="tasting-addon__price">+$195</span></span>
+                                <span class="tasting-addon">Grand Reserve <span class="tasting-addon__price">+$450</span></span>
+                            </div>
+                        </div>
+                        <a href="reservations.html" class="btn btn--primary tasting-option__cta">Book Chef's Table</a>
+                    </article>
+
+                    <article class="tasting-option" data-animate>
+                        <div class="tasting-option__header">
+                            <div class="tasting-option__icon" aria-hidden="true">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="1.5"/>
+                                    <path d="M24 14v10l7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <path d="M16 32c0-4 3-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="tasting-option__info">
+                                <h3 class="tasting-option__name">Lunch Prix Fixe</h3>
+                                <p class="tasting-option__description">Three courses, available Friday–Saturday 12:00–2:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="tasting-option__details">
+                            <div class="tasting-option__price">
+                                <span class="tasting-option__amount">$85</span>
+                                <span class="tasting-option__per">per person</span>
+                            </div>
+                            <div class="tasting-option__addons">
+                                <span class="tasting-addon">Wine Pairing <span class="tasting-addon__price">+$55</span></span>
+                            </div>
+                        </div>
+                        <a href="reservations.html" class="btn btn--outline tasting-option__cta">Reserve Lunch</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- À La Carte Menu -->
+        <section class="ala-carte" aria-labelledby="ala-carte-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 class="section-title" id="ala-carte-title">À La Carte</h2>
+                    <p class="section-subtitle">Available for dinner service Tuesday through Saturday</p>
+                </header>
+
+                <!-- Menu Tabs -->
+                <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+                    <button class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-starters" id="tab-starters">Starters</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-mains" id="tab-mains" tabindex="-1">Mains</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-desserts" id="tab-desserts" tabindex="-1">Desserts</button>
+                    <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-wine" id="tab-wine" tabindex="-1">Wine by Glass</button>
+                </div>
+
+                <!-- Starters Panel -->
+                <div class="menu-panel is-active" role="tabpanel" id="panel-starters" aria-labelledby="tab-starters" data-animate>
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Cold Starters</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Oysters on the Half Shell</h4>
+                                    <span class="menu-item__price">$24 / $42</span>
+                                </div>
+                                <p class="menu-item__description">Daily selection of East & West Coast oysters, mignonette, lemon, cocktail sauce</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                    <span class="menu-tag">Raw</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Hamachi Crudo</h4>
+                                    <span class="menu-item__price">$26</span>
+                                </div>
+                                <p class="menu-item__description">Yuzu kosho, cucumber, radish, shiso, toasted sesame</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Beef Tartare</h4>
+                                    <span class="menu-item__price">$28</span>
+                                </div>
+                                <p class="menu-item__description">Hand-cut prime beef, quail egg, capers, shallots, Dijon, potato chips</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Burrata & Heirloom Tomatoes</h4>
+                                    <span class="menu-item__price">$22</span>
+                                </div>
+                                <p class="menu-item__description">Creamy burrata, compressed heirloom tomatoes, basil oil, aged balsamic, grilled sourdough</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Hot Starters</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Foie Gras Terrine</h4>
+                                    <span class="menu-item__price">$28</span>
+                                </div>
+                                <p class="menu-item__description">House-cured duck liver, fig compote, brioche toast, Sauternes gelée</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Roasted Bone Marrow</h4>
+                                    <span class="menu-item__price">$26</span>
+                                </div>
+                                <p class="menu-item__description">Herb salad, shallot marmalade, grilled country bread, sea salt</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Lobster Bisque</h4>
+                                    <span class="menu-item__price">$24</span>
+                                </div>
+                                <p class="menu-item__description">Maine lobster, cognac cream, chive oil, brioche croutons</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF*</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Wild Mushroom Vol-au-Vent</h4>
+                                    <span class="menu-item__price">$22</span>
+                                </div>
+                                <p class="menu-item__description">Foraged mushrooms, truffle cream, puff pastry, chervil</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Soups & Salads</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">French Onion Soup</h4>
+                                    <span class="menu-item__price">$18</span>
+                                </div>
+                                <p class="menu-item__description">Caramelized onions, beef consommé, Gruyère, crouton</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Little Gem Caesar</h4>
+                                    <span class="menu-item__price">$16</span>
+                                </div>
+                                <p class="menu-item__description">House-made dressing, white anchovies, parmesan frico, garlic croutons</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V*</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mains Panel -->
+                <div class="menu-panel" role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" hidden data-animate>
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Seafood</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Dover Sole Meunière</h4>
+                                    <span class="menu-item__price">$52</span>
+                                </div>
+                                <p class="menu-item__description">Whole roasted sole, browned butter, capers, parsley, lemon, haricots verts</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF*</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Pan-Seared Scallops</h4>
+                                    <span class="menu-item__price">$48</span>
+                                </div>
+                                <p class="menu-item__description">Cauliflower purée, pancetta, pearl onions, truffle vinaigrette, microgreens</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Branzino en Papillote</h4>
+                                    <span class="menu-item__price">$42</span>
+                                </div>
+                                <p class="menu-item__description">Mediterranean sea bass, fennel, tomato, olives, herbs, white wine steam</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Poultry & Meat</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Wagyu Beef Bourguignon</h4>
+                                    <span class="menu-item__price">$68</span>
+                                </div>
+                                <p class="menu-item__description">A5 Miyazaki wagyu, pearl onions, mushrooms, lardons, truffle pomme purée</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Rack of Lamb</h4>
+                                    <span class="menu-item__price">$58</span>
+                                </div>
+                                <p class="menu-item__description">Herb-crusted New Zealand lamb, ratatouille, rosemary jus, mint pesto</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Roasted Chicken for Two</h4>
+                                    <span class="menu-item__price">$72</span>
+                                </div>
+                                <p class="menu-item__description">Free-range bird, pommes dauphinoise, seasonal vegetables, natural jus (serves 2)</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Duck Breast à l'Orange</h4>
+                                    <span class="menu-item__price">$46</span>
+                                </div>
+                                <p class="menu-item__description">Maple Leaf Farms duck, Grand Marnier sauce, wild rice, broccolini</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Vegetarian</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Truffle Ricotta Gnocchi</h4>
+                                    <span class="menu-item__price">$34</span>
+                                </div>
+                                <p class="menu-item__description">House-made gnocchi, black truffle, parmesan cream, chives</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Roasted Cauliflower Steak</h4>
+                                    <span class="menu-item__price">$30</span>
+                                </div>
+                                <p class="menu-item__description">Romesco sauce, marcona almonds, raisins, parsley, lemon</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">VG</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Desserts Panel -->
+                <div class="menu-panel" role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" hidden data-animate>
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Desserts</h3>
+                        <ul class="menu-items">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Grand Marnier Soufflé</h4>
+                                    <span class="menu-item__price">$18</span>
+                                </div>
+                                <p class="menu-item__description">Prepared to order, vanilla bean crème anglaise (please allow 20 minutes)</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Chocolate Tart</h4>
+                                    <span class="menu-item__price">$16</span>
+                                </div>
+                                <p class="menu-item__description">70% Valrhona chocolate, salted caramel, whipped crème fraîche, cocoa nibs</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                    <span class="menu-tag">GF*</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Crème Brûlée</h4>
+                                    <span class="menu-item__price">$14</span>
+                                </div>
+                                <p class="menu-item__description">Classic vanilla bean, seasonal berries, shortbread cookie</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                    <span class="menu-tag">GF</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Tarte Tatin</h4>
+                                    <span class="menu-item__price">$16</span>
+                                </div>
+                                <p class="menu-item__description">Caramelized apples, puff pastry, calvados crème fraîche</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Artisan Cheese Selection</h4>
+                                    <span class="menu-item__price">$24</span>
+                                </div>
+                                <p class="menu-item__description">Three rotating cheeses, honeycomb, fig jam, candied nuts, artisan crackers</p>
+                                <div class="menu-item__tags">
+                                    <span class="menu-tag">V</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Wine Panel -->
+                <div class="menu-panel" role="tabpanel" id="panel-wine" aria-labelledby="tab-wine" hidden data-animate>
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Champagne & Sparkling</h3>
+                        <ul class="menu-items menu-items--wine">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Bollinger Special Cuvée</h4>
+                                    <span class="menu-item__price">$28 / $140</span>
+                                </div>
+                                <p class="menu-item__description">Champagne, France — Rich, brioche notes, fine bubbles</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Pierre Péters Cuvée de Réserve</h4>
+                                    <span class="menu-item__price">$32 / $160</span>
+                                </div>
+                                <p class="menu-item__description">Blanc de Blancs, Champagne — Pure chalk, citrus, mineral</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">White Wine</h3>
+                        <ul class="menu-items menu-items--wine">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Domaine de la Romanée-Conti Montrachet</h4>
+                                    <span class="menu-item__price">$85 / $420</span>
+                                </div>
+                                <p class="menu-item__description">Burgundy, France — Legendary Chardonnay, honey, hazelnut, endless finish</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Château Smith Haut Lafitte Blanc</h4>
+                                    <span class="menu-item__price">$24 / $110</span>
+                                </div>
+                                <p class="menu-item__description">Pessac-Léognan, Bordeaux — Sauvignon/Sémillon, citrus, texture</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Hugel Gewurztraminer Classic</h4>
+                                    <span class="menu-item__price">$16 / $70</span>
+                                </div>
+                                <p class="menu-item__description">Alsace, France — Lychee, rose, ginger, off-dry</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Red Wine</h3>
+                        <ul class="menu-items menu-items--wine">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Château Margaux 2015</h4>
+                                    <span class="menu-item__price">$95 / $475</span>
+                                </div>
+                                <p class="menu-item__description">Margaux, Bordeaux — First Growth, violet, cassis, silky tannins</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Domaine Dujac Clos de la Roche</h4>
+                                    <span class="menu-item__price">$72 / $360</span>
+                                </div>
+                                <p class="menu-item__description">Morey-Saint-Denis, Burgundy — Grand Cru Pinot, red fruit, earth, elegance</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Château de Beaucastel Châteauneuf-du-Pape</h4>
+                                    <span class="menu-item__price">$28 / $130</span>
+                                </div>
+                                <p class="menu-item__description">Rhône, France — Grenache blend, garrigue, dark fruit, spice</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Opus One 2018</h4>
+                                    <span class="menu-item__price">$85 / $425</span>
+                                </div>
+                                <p class="menu-item__description">Napa Valley, USA — Iconic blend, blackberry, cedar, velvety</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="menu-category__title">Dessert & Fortified</h3>
+                        <ul class="menu-items menu-items--wine">
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Château d'Yquem 2016</h4>
+                                    <span class="menu-item__price">$65 / $390</span>
+                                </div>
+                                <p class="menu-item__description">Sauternes, France — Liquid gold, apricot, honey, marmalade</p>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item__header">
+                                    <h4 class="menu-item__name">Graham's 20 Year Tawny Port</h4>
+                                    <span class="menu-item__price">$18 / $160</span>
+                                </div>
+                                <p class="menu-item__description">Douro, Portugal — Nut, caramel, dried fruit, long finish</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dietary Notes -->
+        <section class="dietary-notes" aria-labelledby="dietary-title">
+            <div class="container">
+                <div class="dietary-notes__grid">
+                    <div class="dietary-note" data-animate>
+                        <h3 class="dietary-note__title">Dietary Symbols</h3>
+                        <ul class="dietary-note__list">
+                            <li><span class="menu-tag">V</span> Vegetarian</li>
+                            <li><span class="menu-tag">VG</span> Vegan</li>
+                            <li><span class="menu-tag">GF</span> Gluten-Free</li>
+                            <li><span class="menu-tag">*</span> Can be modified</li>
+                        </ul>
+                    </div>
+                    <div class="dietary-note" data-animate>
+                        <h3 class="dietary-note__title">Allergies & Restrictions</h3>
+                        <p class="dietary-note__text">Please inform your server of any allergies or dietary restrictions. Our kitchen handles common allergens including nuts, shellfish, dairy, and gluten. While we take precautions, we cannot guarantee complete absence of cross-contamination.</p>
+                    </div>
+                    <div class="dietary-note" data-animate>
+                        <h3 class="dietary-note__title">Pricing Note</h3>
+                        <p class="dietary-note__text">Wine prices listed as glass / bottle. Vintages subject to change based on availability. Corkage fee: $50 per 750ml bottle (limit 2 bottles per table).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-section__content" data-animate>
+                    <h2 class="cta-section__title" id="cta-title">Ready to Dine?</h2>
+                    <p class="cta-section__description">Reserve your table for an unforgettable evening at La Maison</p>
+                    <div class="cta-section__actions">
+                        <a href="reservations.html" class="btn btn--primary btn--large">Make a Reservation</a>
+                        <a href="order.html" class="btn btn--outline btn--large">Order for Pickup</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="index.html" class="footer__logo" aria-label="La Maison - Home">
+                        <span class="footer__logo-mark">LM</span>
+                        <span class="footer__logo-text">La Maison</span>
+                    </a>
+                    <p class="footer__tagline">Fine dining since 1987. Where every meal is a celebration of craft, season, and hospitality.</p>
+                    <div class="footer__social" aria-label="Social media links">
+                        <a href="#" class="footer__social-link" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    </div>
+                </div>
+                <nav class="footer__nav" aria-label="Footer navigation">
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Dining</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="menu.html">Our Menu</a></li>
+                            <li><a href="reservations.html">Reservations</a></li>
+                            <li><a href="order.html">Order Online</a></li>
+                            <li><a href="events.html">Private Events</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">About</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="about.html">Our Story</a></li>
+                            <li><a href="about.html#team">The Team</a></li>
+                            <li><a href="about.html#sustainability">Sustainability</a></li>
+                            <li><a href="about.html#press">Press & Awards</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Contact</h4>
+                        <address class="footer__contact">
+                            <p>128 Culinary Lane</p>
+                            <p>Downtown District, NY 10001</p>
+                            <p><a href="tel:+15550192837">(555) 019-2837</a></p>
+                            <p><a href="mailto:hello@lamaison.example">hello@lamaison.example</a></p>
+                        </address>
+                    </div>
+                    <div class="footer__nav-column">
+                        <h4 class="footer__nav-title">Hours</h4>
+                        <ul class="footer__hours">
+                            <li><span>Tuesday – Thursday</span><span>5:30 PM – 10:00 PM</span></li>
+                            <li><span>Friday – Saturday</span><span>5:30 PM – 11:00 PM</span></li>
+                            <li><span>Sunday – Monday</span><span>Closed</span></li>
+                            <li class="footer__hours-note">*Last seating 90 minutes before close</li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 La Maison. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
